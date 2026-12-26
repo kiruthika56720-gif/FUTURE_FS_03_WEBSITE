@@ -1,0 +1,55 @@
+.operating-hours {
+  padding-block: 32px;
+  background-color: var(--color-bg);
+}
+
+.operating-hours__banner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 28px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1b4d82 100%);
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.operating-hours__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background-color: rgba(37, 182, 164, 0.2);
+  color: #7ee7d9;
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.operating-hours__title {
+  color: #ffffff;
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.operating-hours__note {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 1rem;
+  max-width: 640px;
+}
+
+.operating-hours__actions {
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .operating-hours__banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 44px;
+  }
+}

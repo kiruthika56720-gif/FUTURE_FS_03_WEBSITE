@@ -1,0 +1,133 @@
+.doctors-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.doctor-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.doctor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-strong);
+}
+
+.doctor-card__illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.doctor-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 24px;
+}
+
+.doctor-card__speciality {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-soft);
+  color: #0e6f63;
+  font-family: var(--font-heading);
+  font-size: 0.78125rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.doctor-card__speciality--pending {
+  background-color: var(--color-bg-alt);
+  color: var(--color-text-muted);
+}
+
+.doctor-card__name {
+  font-size: 1.3125rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.doctor-card__qualification {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  margin-bottom: 16px;
+}
+
+.doctor-card__schedule {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  margin-bottom: 20px;
+}
+
+.doctor-card__timing {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.doctor-card__timing-icon {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.doctor-card__timing-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-light);
+  margin-bottom: 2px;
+}
+
+.doctor-card__timing-value {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.doctor-card__timing-note {
+  font-size: 0.84375rem;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+.doctor-card__cta {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .doctors-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+}
